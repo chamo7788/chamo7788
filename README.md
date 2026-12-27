@@ -14,10 +14,6 @@
 # 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nestjs,dotnet,cs,java,python,vite,threejs,nodejs,npm,postgres,supabase,firebase,prisma,aws,vercel,githubactions,git,github,postman,figma,mui,tailwind,vscode,kali,reddot)](https://skillicons.dev)
 
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=chamo7788&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=chamo7788&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
 
 ## 📫 Connect With Me
 
